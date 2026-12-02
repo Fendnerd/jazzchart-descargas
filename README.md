@@ -23,6 +23,9 @@ Es gratis y sin fines de lucro. **[Bajar la última versión](https://github.com
 2. Si aparece "Windows protegió su PC", tocá **Más información → Ejecutar de todos modos** (pasa porque la app no está firmada).
 3. Seguí el instalador.
 
+## Temas de jazz (opcional)
+La app viene sin temas (solo algunos de ejemplo). Si querés, en **Archivo → Bajar temas de jazz…** se bajan unos 1.460 cifrados de standards y quedan en la lista «Jazz». Son **solo para practicar y estudiar, sin fines comerciales**: las canciones son de sus autores, no los vendas ni los publiques.
+
 ## Algo no anda
 Dentro de la app: **Reportar un problema**. Contá qué estabas haciendo; el reporte me llega directo.
 
