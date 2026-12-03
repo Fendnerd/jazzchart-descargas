@@ -1,0 +1,28 @@
+name: Listas de la comunidad
+# Cada 10 minutos trae las listas publicadas desde la app y las sube a paquetes/comunidad/ (y al catálogo).
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: comunidad
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/comunidad.py
+      - name: Subir cambios
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "gualicho10"
+            git config user.email "245875191+gualicho10@users.noreply.github.com"
+            git add paquetes
+            git commit -m "Listas de la comunidad"
+            git push
+          else
+            echo "Sin cambios"
+          fi
