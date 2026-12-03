@@ -11,6 +11,20 @@
       "lista": "Jazz",
       "url": "https://github.com/gualicho10/jazzchart-descargas/releases/download/temas-jazz/Temas-de-jazz.json",
       "aviso": "Son solo para practicar y estudiar, sin fines comerciales: las canciones son de sus autores. No los vendas ni los publiques."
+    },
+    {
+      "id": "c-mx7n8tub7fc139",
+      "nombre": "Prueba del sistema",
+      "descripcion": "Lista de prueba, se borra enseguida",
+      "temas": 2,
+      "peso": "1 KB",
+      "version": 1,
+      "lista": "Prueba del sistema",
+      "url": "https://raw.githubusercontent.com/gualicho10/jazzchart-descargas/main/paquetes/comunidad/mx7n8tub7fc139.json",
+      "aviso": "Lista compartida por alguien que usa JazzChart, para practicar y estudiar, sin fines comerciales. Las canciones son de sus autores.",
+      "autor": "Prueba",
+      "comunidad": true,
+      "fecha": "2026-12-03"
     }
   ]
 }
