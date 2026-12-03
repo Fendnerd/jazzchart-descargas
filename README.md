@@ -23,8 +23,12 @@ Es gratis y sin fines de lucro. **[Bajar la última versión](https://github.com
 2. Si aparece "Windows protegió su PC", tocá **Más información → Ejecutar de todos modos** (pasa porque la app no está firmada).
 3. Seguí el instalador.
 
-## Temas de jazz (opcional)
-La app viene sin temas (solo algunos de ejemplo). Si querés, en **Archivo → Bajar temas de jazz…** se bajan unos 1.460 cifrados de standards y quedan en la lista «Jazz». Son **solo para practicar y estudiar, sin fines comerciales**: las canciones son de sus autores, no los vendas ni los publiques.
+## Paquetes de temas (opcional)
+La app viene sin temas (solo algunos de ejemplo). En la barra lateral, **Paquetes de temas** muestra las listas que se pueden bajar, por ejemplo unos 1.460 cifrados de standards de jazz (quedan en la lista «Jazz»). Cuando haya paquetes nuevos aparecen ahí solos. Son **solo para practicar y estudiar, sin fines comerciales**: las canciones son de sus autores, no los vendas ni los publiques.
+
+Tus listas, de dos maneras (clic derecho en la playlist):
+- **Exportar lista…** guarda un archivo para pasárselo a quien quieras; quien lo abra con Importar (o lo arrastre a la ventana) recibe la lista con sus temas. No se publica en ningún lado.
+- **Publicar lista…** la deja para todos, en Paquetes de temas → De la comunidad, firmada con el nombre que elijas (o como Anónimo). Antes de publicarse se revisa que sea solo texto con el formato de JazzChart (sin links ni nada raro). Al publicar aceptás que esos cifrados se usen libremente para practicar y estudiar, sin fines comerciales.
 
 ## Algo no anda
 Dentro de la app: **Reportar un problema**. Contá qué estabas haciendo; el reporte me llega directo.
