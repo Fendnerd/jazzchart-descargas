@@ -2,7 +2,7 @@
 
 JazzChart muestra cifrados de temas y los toca con una banda (piano, contrabajo y batería) para practicar: elegís tempo, tonalidad, estilo y cuántas vueltas, y tocás encima. También tiene editor de cifrados, afinador, listas y exporta a PDF.
 
-Es gratis y sin fines de lucro. **[Bajar la última versión](https://github.com/gualicho10/jazzchart-descargas/releases/latest)**
+Es gratis y sin fines de lucro. **[Bajar la última versión](https://fendnerd.github.io/jazzchart/)**
 
 | Computadora | Archivo |
 |---|---|
