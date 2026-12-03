@@ -1,0 +1,16 @@
+{
+  "format": "jazzchart-catalogo/1",
+  "paquetes": [
+    {
+      "id": "jazz",
+      "nombre": "Temas de jazz",
+      "descripcion": "Unos 1.460 standards de jazz. Quedan en la lista «Jazz».",
+      "temas": 1460,
+      "peso": "640 KB",
+      "version": 1,
+      "lista": "Jazz",
+      "url": "https://github.com/gualicho10/jazzchart-descargas/releases/download/temas-jazz/Temas-de-jazz.json",
+      "aviso": "Son solo para practicar y estudiar, sin fines comerciales: las canciones son de sus autores. No los vendas ni los publiques."
+    }
+  ]
+}
